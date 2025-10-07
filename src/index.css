@@ -1,0 +1,91 @@
+/* ================================
+   Navbar Modern Styling
+================================ */
+.navbar {
+  background: linear-gradient(90deg, #0d6efd, #6610f2);
+  padding: 0.8rem 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+}
+
+.navbar-brand {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #ffffff !important;
+  letter-spacing: 1px;
+}
+
+.navbar-brand:hover {
+  color: #ffcc00 !important;
+}
+
+/* Nav links */
+.nav-link {
+  color: #f1f1f1 !important;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+  margin-left: 1rem;
+}
+
+.nav-link:hover {
+  color: #ffffff !important;
+}
+
+/* Animated underline */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #ffcc00;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Active link style */
+.nav-link.active {
+  color: #ffcc00 !important;
+  font-weight: 600;
+}
+
+/* Navbar collapse (mobile) */
+.navbar-collapse {
+  justify-content: flex-end;
+}
+
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+/* Adjust dropdown background for mobile view */
+@media (max-width: 991px) {
+  .navbar-collapse {
+    background: rgba(13, 110, 253, 0.95);
+    border-radius: 0 0 10px 10px;
+    padding: 10px;
+  }
+
+  .nav-link {
+    color: #fff !important;
+    padding: 10px 0;
+  }
+
+  .nav-link::after {
+    display: none;
+  }
+}
+
+/* Add space below fixed navbar */
+body {
+  padding-top: 70px;
+}
